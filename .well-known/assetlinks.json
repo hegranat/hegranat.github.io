@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hegranat.twa",
+        "sha256_cert_fingerprints": ["AF:90:32:20:CD:CC:70:7F:82:83:5A:DB:11:D8:5B:CA:65:92:42:1C:EF:14:DE:B9:46:CA:EB:BA:23:F5:E9:22"]
+      }
+    }]
